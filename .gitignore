@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# 构建输出
+build/
+Debug/
+Release/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 编译中间文件
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.su
